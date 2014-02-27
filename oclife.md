@@ -70,32 +70,32 @@ After unzipping the downloaded archive under the `apps` directory of ownCloud, t
 #How to use
 On the main page a new `Tags` icon on the left menu bar should appears; select it; a single item called `root` is displayed: That is the root tag, parent of all the tags you will create.
 
-![Where Tag menu item will appear](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.06.26.png)
+![Where Tag menu item will appear](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.06.26.png)
 _Showing where "Tag" menu item will appears_
 
-![The "root" item](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.07.39.png)
+![The "root" item](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.07.39.png)
 _This is the very first tag: "Root"_
 
 A right click on the `root` tag shows the contextual menu; choose `New` to enter a new tag.
 As you can see there are other two options like `Rename` and `Delete` which the meanings and usage should be trivial.
 
-![The context menu](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.08.55.png)
+![The context menu](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.08.55.png)
 _The context menu_
 
 **Note:** Of course you cannot rename or delete the `root` tag!
 
 A small note about the icon of each tag: the `globe`. This icon means that the tag is `global`: A global tag (as the name implies) is visible to all the users of that installation of ownCloud! In a near future I'll implements also personal tags (with different icon of course!).
 
-![The globe means "Global"](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.09.39.png)
+![The globe means "Global"](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.09.39.png)
 _The globe means "Global": Everyone can see this tag!_
 
 There is also an alternative way to create tags.
 Browsing the files listing and hoovering over a file, the actions icons will appears; you note a new icon called `Informations`; clicking on it opens a popup with basic informations on that file and a tagbox on the bottom; insert there the tag you like to create and hit enter; a popup asking for confirmation appears: confirm and the tag will be created.
 
-![The new "Informations" item](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.10.15.png)
+![The new "Informations" item](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.10.15.png)
 _The new "Informations" item_
 
-![What the information window looks like](https://github.com/fpiraneo/oclife/blob/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.11.32.png)
+![What the information window looks like](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.11.32.png)
 _What the informations window looks like_
 
 #Future developments
