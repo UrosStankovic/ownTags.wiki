@@ -70,6 +70,8 @@ After unzipping the downloaded archive under the `apps` directory of ownCloud, t
 #How to use
 On the main page a new `Tags` icon on the left menu bar should appears; select it; a single item called `root` is displayed: That is the root tag, parent of all the tags you will create.
 
+
+
 A right click on the `root` tag shows the contextual menu; choose `New` to enter a new tag.
 As you can see there are other two options like `Rename` and `Delete` which the meanings and usage should be trivial.
 
