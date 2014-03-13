@@ -68,6 +68,7 @@ Note: The `.../appinfo/info.xml` contains some behaviour of oclife under ownClou
 After unzipping the downloaded archive under the `apps` directory of ownCloud, the app has to be activated; login on ownCloud as `administrator` (note: the actual administrator's username can be different following your installation), in the lower left corner of the page you can find the `apps` menu icon; recall it then browse the app listing to look for `oclife`; select and enable it.
 
 #How to use
+##Simple tagging
 On the main page a new `Tags` icon on the left menu bar should appears; select it; a single item called `root` is displayed: That is the root tag, parent of all the tags you will create.
 
 ![Where Tag menu item will appear](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.06.26.png)
@@ -97,6 +98,32 @@ _The new "Informations" item_
 
 ![What the information window looks like](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-02-27%20alle%2020.11.32.png)
 _What the informations window looks like_
+
+##Massive tagging
+Maybe you have to assign the same tag to several files; you have two options:
+1. Edit each file at once;
+2. Select all the files you want to assing the tag(s) and tag them! I prefers the second of course!
+
+![When you select several files...](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-03-13%20alle%2019.22.06.png)
+_When you select several files..._
+
+When you select several files (in the same directory of course) the files action headers appears on top of the file table; you'll note that the `Tag group` item; pushing on it a new popup appears.
+
+![Tag multiple file popup](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-03-13%20alle%2019.23.44.png)
+_Tag multiple file popup_
+
+The popup above has three sections:
+
+1. General information and preview - Allows to see the preview of selected file and some informations about; you can choose with the menu which file to see and work on; `All selected files` allows to work on all the selected files;
+
+2. Tags common to all files - The tags that are commons to all the files; active only when `All selected files` menu item is choosen; insert here the tags you want to assign to all the files;
+
+3. Tags for the selected file - Here the tags that belongs to the choosen file; disabled when `All selected files` is choosen; obviously here also the tags that are common to all the choosen files;
+
+![Choosing a single file](https://raw.github.com/fpiraneo/oclife/master/oclife/docs/images/Schermata%202014-03-13%20alle%2019.24.34.png)
+_Choosing a single file_
+
+Above what you see when you select a single file; you get also the preview of the file that is not available when you choose `All selected files` from the menu.
 
 #Future developments
 Again, this is just the first release of the app and features can be added or improved.
