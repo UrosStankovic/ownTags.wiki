@@ -129,7 +129,7 @@ Above what you see when you select a single file; you get also the preview of th
 Again, this is just the first release of the app and features can be added or improved.
 
 ##Localizations
-Actually only the English language is implemented; the localization infrastructure will be added in the next future; I can provide localization file for Italian and French; for other languages feels free to send me your contribute.
+Actually only the English, French and Italian languages has been implemented; please feel free to send me your translations!
 
 ##Multiple languages tags
 I'm a Swiss resident; in Switzerland we currently use four languages plus English; the localization not only of the application but also of the data is a must. The infrastructure to add a single tag with multiple language is present; it need to be handled by the logic.
