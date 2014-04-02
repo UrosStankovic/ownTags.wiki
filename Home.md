@@ -153,6 +153,9 @@ Not all functionality works with encrypted files, i.e. image rotations, EXIF dat
 ###Rename a file
 After renaming a file the *work in progress* is shown forever; my suspect is trouble in the ownCloud infrastructures to handle the *file rename* hook.
 
+###Limitations under Debian 7 "weezy"
+I just discovered some throubles handling RAW images on installations under Debian 7; the thumbnails don't renders at all and appears completely black, despite the RAW file is correctly read and interpreted. I tried some workaround without any success. Under Ubuntu 13.10 and derivates this problem don't appears. This may be caused by interfacing between ufraw-batch and php5-imagick: I think this because interpreting the same RAW directly without passing with ImageMagick and PHP works fine.
+
 #Special thanks to
 This app has been written in my spare time and on a train between Bellinzona and Mezzovico, on the path between my house and the company where I work.
 My first thank is for my wife - Thank you very much for her patience! It's not an easy task to live with a software engineer.
