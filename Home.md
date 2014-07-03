@@ -146,6 +146,9 @@ Tags with multiple parents; consider the files related to `Blaise Pascal` that c
 ##Personal vs. Global tags
 All tags are actually **global**, this means that all the users of one installation of ownCloud can see all the tags; personal tags allows to define tags related to a single user that cannot be seen by others.
 
+##Use of embedded search engine
+Use the embedded search engine to search tags and presents results.
+
 ##Known issues
 ###Encrypted files
 Not all functionality works with encrypted files, i.e. image rotations, EXIF data readings and so on. We suggest to keep the data unencrypted.
@@ -155,6 +158,7 @@ After renaming a file the *work in progress* is shown forever; my suspect is tro
 
 ###Limitations under Debian 7 "weezy"
 I just discovered some throubles handling RAW images on installations under Debian 7; the thumbnails don't renders at all and appears completely black, despite the RAW file is correctly read and interpreted. I tried some workaround without any success. Under Ubuntu 13.10 and derivates this problem don't appears. This may be caused by interfacing between ufraw-batch and php5-imagick: I think this because interpreting the same RAW directly without passing with ImageMagick and PHP works fine.
+Under Debian 7 I recompiled ImageMagick from the sources of latest release and it worked fine.
 
 #Special thanks to
 This app has been written in my spare time and on a train between Bellinzona and Mezzovico, on the path between my house and the company where I work.
