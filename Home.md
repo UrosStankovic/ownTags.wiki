@@ -1,19 +1,22 @@
-**IMPORTANT NOTE:** This project is in development stage and should not be used in production environment and / or with important data. Nor the author nor any other thirty party can be responsible for any damage or data loss.
+**IMPORTANT NOTE:** Despite I used this project also for my own purposes and I have positive feedbacks from other users, all precautions should be taken to avoid data loss; remember that regular and well done backup of your cloud can save you from data loss and consequent headaches. Nor the author nor any other thirty party can be responsible for any damage or data loss.
 
 #About this document
-This document has been written by Francesco Piraneo G. the author of oclife referring to the version committed on February 23 2014. Contained informations may not apply to future releases of oclife. I’m an Italian mother tongue so I’m very sorry for any mistake made editing this document: Please feel free to submit improvements.
+This document has been written by Francesco Piraneo G. the author of oclife referring to the version committed on October 23 2014. Contained informations may not apply to different releases of oclife. I’m an Italian mother tongue so I’m very sorry for any mistake made editing this document: Please feel free to submit improvements.
 
 #About
 oclife allow an ownCloud user to manage and add hierarchical tags to his document. One or more tag can be added to the document to better identify his property; I personally plan to use it extensively to add tags to the thousands of pictures I took since I buy my first digicam: Since Y2K (year where I bought my Nikon Coolpix 995) I took pictures that I collected into a directory structure of my PC first and then on my server and NAS. I was satisfied of this arrangement since I realized that storing then successive looking for a particular picture was not so trivial; for a picture taken in Russia and depicting one person for example: Should I store that picture under `/NAS/Russia` or under `/NAS/PersonName`? And what are pictures I took in Canada? I’d like to see like on a light board all the pictures taken in Canada to look for a particular one!
 
 Extending this concept for other kind of document like MP3 is automatic: What are all my stored audio files containing all birds sound I collected in 2008?
 
-A similar concept has been implemented in `phTagr`() by …, a product that I love but it cannot actually be extended to other kind of document than pictures and I’ve found it hard to expand it to support other kind of picture format (like digicam’s RAW and old Kodak PhotoCD).
+A similar concept has been implemented in `phTagr`(http://www.phtagr.org/), a product that I love but it cannot actually be extended to other kind of document than pictures and I’ve found it hard to expand it to support other kind of picture format (like digicam’s RAW and old Kodak PhotoCD).
 
 ##What is it
-oclife allows to declare all the tags under the main menu entrance `Tags`, allowing basic editing like “Rename”, “Delete” and with a simple drag and drop putting them in a hierarchical tree. On the main tags editing page, simply selecting one or more tag(s) the app shows all the documents with that tag(s). Clicking on a document’s thumbnail the ownCloud path of that document is shown.
+oclife allows to declare all the tags under the main menu entrance `Tags`, allowing basic editing like “Rename”, “Delete” and with a simple drag and drop putting them in a hierarchical tree. On the main tags editing page, simply selecting one or more tag(s) the app shows all the documents with that tag(s). Clicking on a document’s thumbnail a preview of that document is shown.
 
-Tags can be assigned to the document using the `Info` window that can be recalled on the main file page, browsing through all the file: Simply hover with the mouse on a document to show the related operations allowed on that document. The information window also produces an enlarged thumbnail supporting other file formats than the standard ownCloud libraries.
+![The image preview](https://raw.github.com/fpiraneo/oclife/master/docs/images/12.PNG)
+_An enlarged preview is shown when you click over a thumbnail_
+
+Tags can be assigned to the document using the `Info` window that can be recalled on the main file page, browsing through all the file: Simply hover with the mouse on a document to show the related operations allowed on that document. The information window also produces an enlarged thumbnail supporting other file formats than the standard ownCloud libraries (only with ImageMagick enabled).
 
 ###The concept of hierarchical
 Few words on the concept of hierarchy: As above I plan to use this product with pictures but the concept can be extensively used on other kind of documents. Consider pictures taken in Great Britain’s region like `Wales`, `England` and `Scotland`; each of them has been taken in `London`, `Manchester`, `Wrexham` and `Edinburgh`. We have the choice - for example - for a picture taken in `London` to assign the `London` tag but for a successive search for all the pictures taken in United Kingdom, the picture taken in `London` doesn’t appears, compelling us to insert three tags: `London`, `England` and `United Kingdom` ... may be also ... `Europe`?  
@@ -32,22 +35,15 @@ Simply declaring a tag structure like the following can solve the issue:
 On tag window I can choose the `United Kingdom` tag to let all the pictures taken in `London`, `Wrexham` and `Edinburgh` appears.
 
 ##What is it not
-oclife actually doesn’t incorporate any file viewer or slideshow; it has not been tested on shared documents. Some limitations apply if files are encrypted. Clicking on a thumbnail on the main `Tags` window a popup appears showing the path, not the document.
+oclife actually incorporate a basic file viewer; it has been tested successfully on shared documents. Some limitations apply if files are encrypted. Clicking on a thumbnail on the main `Tags` window a popup appears showing the preview of the document.
 
 #Prerequisites
 ##ownCloud
-oclife has been developed for and tested under ownCloud 6.0; use of oclife under different version of ownCloud may lead to unpredictable results. Despite ownCloud support different RDBMs, oclife has been tested only under MySQL. Feel free to test it with other RDBMs and share your experience.
+oclife has been developed for and tested under ownCloud 7.0; oclife can be used also on ownCloud 6.x; use of oclife under different version of ownCloud may lead to unpredictable results. Despite ownCloud support different RDBMs, oclife has been tested only under MySQL and SQLite. Feel free to test it with other RDBMs and share your experience.
 
-oclife has been developed with a MacBook Pro running MacOS X Maverick. ownCloud doesn’t support MacOS as host OS due to unicode issues.
+ownCloud doesn’t support MacOS as host OS due to unicode issues.
 
-Full MAMP setup:
-* MacOS X 10.9.1
-* Apache 2.2.24
-* PHP 5.4.17
-* MySQL 5.6.14
-* ImageMagick 6.8.8 with php module v. 3.1.2.
-
-oclife has been tested also on servers running Debian Linux.
+oclife has been tested also on servers running debian Linux and ubuntu. Some limitations apply on debian where ImageMagic libraries are not up to date.
 
 ##Thirty party
 oclife uses thirty party modules and library to perform his job; standard modules delivered with ownCloud (like jQuery) will not be listed here.
@@ -58,58 +54,65 @@ oclife uses thirty party modules and library to perform his job; standard module
 Both modules can be downloaded on the developer’s page at GitHub; for sake of simplicity they will be distributed with oclife leaving untouched the original license and credits.
 
 ##ImageMagick vs. GD
-oclife can be used with standard GD graphic library integrated in PHP; GD can handle a limitate number of graphical image format; ImageMagic allows more flexibility but it must be installed manually. Once ImageMagic is installed, it will be sensed automatically by oclife and the usage should be activated manually on the `admin` page by an administrator.
+oclife can be used with standard GD graphic library integrated in PHP; GD can handle a certain number of graphical image format; ImageMagic allows more flexibility but it must be installed manually. Once ImageMagic is installed, it will be sensed automatically by oclife and the usage should be activated manually on the `admin` page by an administrator.
 
 #Installation
 oclife can be downloaded from github (hitting "Download ZIP" pushbutton) then installed under your ownCloud installation directory then the `apps` subdirectory.
 
 Note: The `.../appinfo/info.xml` contains some behaviour of oclife under ownCloud. The `shipped` property of oclife has been set to `TRUE`; this allows the oclife directory to don't be removed when the app is disabled on the Administrator's app page; I think is more practical to leave the inhibited app on the app directory also if they are not enabled.
 
-After unzipping the downloaded archive under the `apps` directory of ownCloud, the app has to be activated; login on ownCloud as `administrator` (note: the actual administrator's username can be different following your installation), in the lower left corner of the page you can find the `apps` menu icon; recall it then browse the app listing to look for `oclife`; select and enable it.
+After unzipping the downloaded archive under the `apps` directory of ownCloud, be sure the directory name of the app is `oclife` and can be freely accessed by webserver (on debian / ubuntu linux flavours set owner to `www-data:www-data`), the app has to be activated; login on ownCloud as `administrator` (note: the actual administrator's username can be different following your installation), in the upper left corner of the page you can find the menu, click on it and an `apps` menu icon should appears; recall it then browse the app listing to look for `oclife`; select and enable it.
+
+![Where Tag menu item will appear](https://raw.github.com/fpiraneo/oclife/master/docs/images/01.PNG)
+_Enabling the app_
 
 #How to use
 ##Simple tagging
 On the main page a new `Tags` icon on the left menu bar should appears; select it; a single item called `root` is displayed: That is the root tag, parent of all the tags you will create.
 
-![Where Tag menu item will appear](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.06.26.png)
+![Where Tag menu item will appear](https://raw.github.com/fpiraneo/oclife/master/docs/images/02.PNG)
 _Showing where "Tag" menu item will appears_
 
-![The "root" item](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.07.39.png)
+![The "root" item](https://raw.github.com/fpiraneo/oclife/master/docs/images/03.PNG)
 _This is the very first tag: "Root"_
 
-A right click on the `root` tag shows the contextual menu; choose `New` to enter a new tag.
-As you can see there are other two options like `Rename` and `Delete` which the meanings and usage should be trivial.
-
-![The context menu](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.08.55.png)
-_The context menu_
+On the upper side of the page you'll find also the toolbar with all the operations that can be performed on the tag.
 
 **Note:** Of course you cannot rename or delete the `root` tag!
 
-A small note about the icon of each tag: the `globe`. This icon means that the tag is `global`: A global tag (as the name implies) is visible to all the users of that installation of ownCloud! In a near future I'll implements also personal tags (with different icon of course!).
+Some notes about the icon of each tag: the `globe`. This icon means that the tag is `global`: A global tag (as the name implies) is visible to all the users of that installation of ownCloud! In a near future I'll implements also personal tags (with different icon of course!).
 
-![The globe means "Global"](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.09.39.png)
-_The globe means "Global": Everyone can see this tag!_
+Each tag has it's own owner and priviledges; this properties defines how the behaviour of the tags. The icon near the tag will indicate the type of the tag: a globe tag represents a global tag, group tags are represented by three peoples and private tags are represented by a single person. Red icon means "read only" and green icon means "read and write" tag. Operation that can be performed on read / write tags are rename and delete. The groups can be defined on the standard ownCloud admin page. Note that only an administrator can change the owner of a tag!
+
+![Differents icons means differents priviledges on the tag](https://raw.github.com/fpiraneo/oclife/master/docs/images/06.PNG)
+_Differents icons means differents priviledges on the tag_
 
 There is also an alternative way to create tags.
 Browsing the files listing and hoovering over a file, the actions icons will appears; you note a new icon called `Informations`; clicking on it opens a popup with basic informations on that file and a tagbox on the bottom; insert there the tag you like to create and hit enter; a popup asking for confirmation appears: confirm and the tag will be created.
 
-![The new "Informations" item](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.10.15.png)
+![The new "Informations" item](https://raw.github.com/fpiraneo/oclife/master/docs/images/09.png)
 _The new "Informations" item_
 
-![What the information window looks like](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-02-27%20alle%2020.11.32.png)
-_What the informations window looks like_
+![What the information window looks like](https://raw.github.com/fpiraneo/oclife/master/docs/images/10.PNG)
+_What the informations window looks like; note that from the previous version an "EXIF" section has been added! With this section was quite easy to discover that Frank Karlitshenk own one of the best digicam on the market!_
+
+![EXIF view](https://raw.github.com/fpiraneo/oclife/master/docs/images/11.PNG)
+_With this section was quite easy to discover that Frank Karlitschek own one of the best digicam on the market!_
+
+![New tag while tagging](https://raw.github.com/fpiraneo/oclife/master/docs/images/13.PNG)
+_Tag creation while tagging a document_
 
 ##Massive tagging
 Maybe you have to assign the same tag to several files; you have two options:
 1. Edit each file at once;
 2. Select all the files you want to assing the tag(s) and tag them! I prefers the second of course!
 
-![When you select several files...](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-03-13%20alle%2019.22.06.png)
+![When you select several files...](https://raw.github.com/fpiraneo/oclife/master/docs/images/20.PNG)
 _When you select several files..._
 
 When you select several files (in the same directory of course) the files action headers appears on top of the file table; you'll note that the `Tag group` item; pushing on it a new popup appears.
 
-![Tag multiple file popup](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-03-13%20alle%2019.23.44.png)
+![Tag multiple file popup](https://raw.github.com/fpiraneo/oclife/master/docs/images/21.PNG)
 _Tag multiple file popup_
 
 The popup above has three sections:
@@ -120,7 +123,7 @@ The popup above has three sections:
 
 3. Tags for the selected file - Here the tags that belongs to the choosen file; disabled when `All selected files` is choosen; obviously here also the tags that are common to all the choosen files;
 
-![Choosing a single file](https://raw.github.com/fpiraneo/oclife/master/docs/images/Schermata%202014-03-13%20alle%2019.24.34.png)
+![Choosing a single file](https://raw.github.com/fpiraneo/oclife/master/docs/images/22.PNG)
 _Choosing a single file_
 
 Above what you see when you select a single file; you get also the preview of the file that is not available when you choose `All selected files` from the menu.
@@ -129,22 +132,19 @@ Above what you see when you select a single file; you get also the preview of th
 Again, this is just the first release of the app and features can be added or improved.
 
 ##Localizations
-Actually only the English, French and Italian languages has been implemented; please feel free to send me your translations!
+Actually only the English, French, Spanish (thank to Ivan Hoffmann) and Italian languages has been implemented; please feel free to send me your translations!
 
 ##Multiple languages tags
 I'm a Swiss resident; in Switzerland we currently use four languages plus English; the localization not only of the application but also of the data is a must. The infrastructure to add a single tag with multiple language is present; it need to be handled by the logic.
 
 ##Direct access to a file
-On the main tag window, clicking on a thumbnail, a popup with the ownCloud path of the file appears, stating where user can find the indicated file. The recall of the `File` app standard functionality (like download or show PDF for PDF file) should be nice; unfortunately I can't understand how I can integrate this feature in the ownCloud infrastructure. **HELP WANTED!!! :-)**
+On the main tag window, clicking on a thumbnail, a popup with a preview of the file appears. The recall of the `File` app standard functionality (like download or show PDF for PDF file) should be nice; unfortunately I can't understand how I can integrate this feature in the ownCloud infrastructure. **HELP WANTED!!! :-)**
 
 ##Sharing by tags
 Allows the user to share a link with a token indicating a slideshow or an album with files with such tags. To be evaluated.
 
 ##Multiple hierarchy
 Tags with multiple parents; consider the files related to `Blaise Pascal` that can be a child of `Scientists` and of `French personalities`; both are corrects and on large archives can be a great added value.
-
-##Personal vs. Global tags
-All tags are actually **global**, this means that all the users of one installation of ownCloud can see all the tags; personal tags allows to define tags related to a single user that cannot be seen by others.
 
 ##Use of embedded search engine
 Use the embedded search engine to search tags and presents results.
