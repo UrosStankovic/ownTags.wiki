@@ -1,5 +1,7 @@
 **IMPORTANT NOTE:** Despite I used this project also for my own purposes and I have positive feedbacks from other users, all precautions should be taken to avoid data loss; remember that regular and well done backup of your cloud can save you from data loss and consequent headaches. Nor the author nor any other thirty party can be responsible for any damage or data loss.
 
+**Notes for migrations:** Please carefully read the chapter "Migration notes" if you are upgrading from the previous version of the app or from OwnCloud 6 to OwnCloud 7.
+
 #About this document
 This document has been written by Francesco Piraneo G. the author of oclife referring to the version committed on October 23 2014. Contained informations may not apply to different releases of oclife. I’m an Italian mother tongue so I’m very sorry for any mistake made editing this document: Please feel free to submit improvements.
 
@@ -127,6 +129,54 @@ The popup above has three sections:
 _Choosing a single file_
 
 Above what you see when you select a single file; you get also the preview of the file that is not available when you choose `All selected files` from the menu.
+
+#Migration notes
+*Bakcup your data!*
+
+Backup your data, the data base and the whole filesystem.
+
+Backup your data and store the backup on a different location than your master server! Do you know Amazon Glacier? Well this may be a nice backup solution!
+
+Proceed to following points *AFTER* you backed up your stuffs, really!
+
+
+-- Take your time to backup now --
+
+
+##From oclife 0.0.1 to 0.1.0 in OwnCloud 6
+In this case the migration from the old app to the new should works fine; I detected no issues on the data base nor on the filesystem; just disable the old app, remove the old app from the "app" directory on the owncloud installation path and install the new version; once enabled the data base will be upgraded to the new structure.
+
+##From oclife 0.0.1 to 0.1.0 and from OwnCloud 6 to OwnCloud 7
+On the installation manual of OwnCloud 7 you can read: "Disable all external applications first then replace OC6 to OC7 then re-enable"; well following this procedure will not work with oclife because OwnCloud compells that the data base tables are already presents! I don't know if it's normal or not but here is the solution.
+
+*NOTE:* to perform this you should know about database and filesystem... ;-)
+
+1. Be sure the app is disabled and remove the `app/oclife/` directory;
+
+2. On the OwnCloud data base backup all the tables beginning with oc_oclife_* with your favorite utiliy; you can use `mysqldump` or `phpmyadmin`; I don't provide more details because you have to know what you are doing. IMPORTANT NOTE: Don't backup the structure, *just backup data*!! If on the backup generated restore SQL script you find some instructions like "DROP TABLE" or "CREATE TABLE" just remove them because the new structure has to be generated;
+
+3. Store a copy of the generated scripts on a safe place: USB keys, dropbox, CD roms are ok;
+
+4. Manually remove all the oc_oclife_* tables from the DB; use `mysql -u user -p` if you like or `phpmyadmin`; 
+
+5. On your filesystem, pointing at your OwnCloud data directory remove on `all users` the directory named `oclife`: Don't worry they just contains thumbnails;
+
+6. Start OwnCloud 7 and enable the new oclife app; after a while the app icon should appears on the main OwnCloud menu;
+
+7. Close your browser and proceed to restore the backed up data from the point 2;
+
+8. If everything worked you should find all your tags and tagged documents as you left.
+
+This procedure worked for me. I don't know it's not possible a direct migration and OwnCloud complains about the data base table already present... maybe somebody will answer.
+
+##Final notes about the backup
+I was so hard on the backup because last month I lost all my data bases; since last year I shut down definitively my in house server and I rented a virtual server from a German company; one day I received an email where they stated that "They will proceed for special maintenance in the next 24 hours to the machines involving my services".
+
+After this terms my server was no longer reachable!!
+
+I opened a VNC session to watch the issue and I discovered that the system volumes appeared corrupted; asking for info they stated that "the maintenance could have left the virtual disks of the virtual servers (with my REAL data) in a REAL inconsistent state"! After this my only option was to rebuild the corrupted volumes with the recovery utilities; I recovered 95% of my data, not the data base unfortunately: data base contained all the data to generate the websites pages, last but not least my personal wikis and my balances (about seven years of data)!!
+
+My BIG fault was to consider the virtual server on a server farm with temperature, humidity, power and access controlled, *SAFE*; the reality is that a machine wherever it is, virtual or real, is never safe, and a regular backup is always a must.
 
 #Future developments
 Again, this is just the first release of the app and features can be added or improved.
