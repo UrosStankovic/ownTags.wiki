@@ -1,5 +1,3 @@
-# HOME
-
 ### IMPORTANT NOTE: 
 This application has been forked from https://github.com/fpiraneo/oclife.<br/>
 The main information about application can be found https://github.com/fpiraneo/oclife/wiki.<br/>
