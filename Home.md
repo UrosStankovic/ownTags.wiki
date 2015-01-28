@@ -51,7 +51,7 @@ _Picture 6:Case-insensitive_
 -The bug is fixed when the tag is deleted. (The Information window was showing id from the deleted tag, because the tag wasn't removed from the database correctly).<br/>
 -Serbian translation added (Latin and cyrillic).<br>
 -The owner of the tag can now change ownership. (The previous app only allowed a admin to do that).<br/>
-
+-The bug is fixed when a new tag is added and the root is not selected. (The previous app was showing changes when you refreshed page).<br/>
 
 
 
