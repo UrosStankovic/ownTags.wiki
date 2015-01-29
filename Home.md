@@ -1,7 +1,7 @@
-# IMPORTANT NOTE: 
+# Important note: 
 This application has been forked from https://github.com/fpiraneo/oclife. The main information about application can be found https://github.com/fpiraneo/oclife/wiki. This app's main purpose is tagging various documents (DOCX,PDF,XLS,...), instead of images. 
 
-# MAJOR CHANGES
+# Major changes
 
 ## Tags window
 Now there is a choice between two types of view (list and grid view) within **Tags** application itself. The list view is set as default, due to app's main purpose. 
