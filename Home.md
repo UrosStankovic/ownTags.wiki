@@ -1,17 +1,12 @@
-### IMPORTANT NOTE: 
-This application has been forked from https://github.com/fpiraneo/oclife.<br/>
-The main information about application can be found https://github.com/fpiraneo/oclife/wiki.<br/>
-This app is mainly for tagging document (DOCX,PDF,XLS,...) <br/>
+# IMPORTANT NOTE: 
+This application has been forked from https://github.com/fpiraneo/oclife. The main information about application can be found https://github.com/fpiraneo/oclife/wiki. This app's main purpose is tagging various documents (DOCX,PDF,XLS,...), instead of images. 
 
-## MAIN CHANGES
+# MAJOR CHANGES
 
-### 1. Tags window
+## 1. Tags window
+Now there is a choice between two types of view (list and grid view) within **Tags** application itself. The list view is set as default, due to app's main purpose. 
 
-Now you have the choice between two types of view (list and grid view).<br/>
-The first one is a list view (default).<br/>
-Also, now you can download,preview or delete tags from tag window.<br/>
-Preview is only for images format or PDF (Picture 3).<br/>
-_Delete tag_ opens a new window with all the tags of a chosen file, choose tags to delete and confirm (Picture 4).<br/>
+Also, now one can download, preview and delete tags directly in **Tags** interface. Preview is available only for images and PDFs (Picture 3). _Delete tag_ opens new popup dispalying all the tags of a chosen file, so one can choose tags to delete and confirm (Picture 4).
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slika22.png" width="700px" />
 
@@ -29,12 +24,15 @@ _Picture 3:Preview PDF_
 
 _Picture 4:Delete tags_
 
-### 2. Information
+## 2. Information
 
-Instead of _Informations_ (uncountable), in the Files window, you have option _Tag_. After clicking on it, the Information window appears with the little changes.<br/>
-EXIF is deleted, and the window is shorter.<br/>
-When you want to add a new tag or rename a tag and the name already exists, alert comes out (picture 5)<br/>
-Also, tags are case-insensitive, "al" and "AL" are same (picure 6).
+Instead of _Informations_ (uncountable), in the Files window, the option has been renamed into more descriptive _Tag_. Upon clicking on it, the **Information** window appears with the small changes.
+
+EXIF is deleted, and the popup window is a bit shorter.
+
+When one wants to append a new tag or rename an existing tag, but the name already exists, alert comes out (Picture 5)
+
+Also, tags are case-insensitive, "al" and "AL" are the same (Picure 6).
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slika1.png" width="700px" />
 
@@ -47,11 +45,11 @@ _Picture 6:Case-insensitive_
 
 ## MINOR CHANGES
 
--Application now works in Internet Explorer, the previous one wasn't showing the Tag window correctly.<br/>
--The bug is fixed when the tag is deleted. (The Information window was showing id from the deleted tag, because the tag wasn't removed from the database correctly).<br/>
--Serbian translation added (Latin and cyrillic).<br>
--The owner of the tag can now change ownership. (The previous app only allowed a admin to do that).<br/>
--The bug is fixed when a new tag is added and the root is not selected. (The previous app was showing changes when you refreshed page).<br/>
+* Application now works in the Internet Explorer, the previous one wasn't showing the Tag app. window correctly.
+* The bug is fixed when the tag is deleted. The Information popup window was showing id from the deleted tag, because the tag hasn't been removed from the database correctly.
+* Serbian translation added (Latin and cyrillic).
+* The owner of the tag can now change tag ownership. The original app only allows admin to do that.
+* The bug is fixed when a new tag is added and the root is not selected. The original app was showing changes only upon manual refresh.
 
 
 
