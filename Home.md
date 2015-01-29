@@ -10,19 +10,19 @@ Also, now one can download, preview and delete tags directly in **Tags** interfa
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slika22.png" width="700px" />
 
-_Picture 1:List view_
+_Picture 1: List view_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slica.png" width="700px" />
 
-_Picture 2:Grid view_
+_Picture 2: Grid view_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/pdf.png" width="700px" />
 
-_Picture 3:Preview PDF_
+_Picture 3: Preview PDF_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/delete.png" width="700px" />
 
-_Picture 4:Delete tags_
+_Picture 4: Delete tags_
 
 ## Information
 
@@ -43,7 +43,7 @@ _Picture 5:Information window_
 
 _Picture 6:Case-insensitive_
 
-# MINOR CHANGES
+# Minor changes
 
 * Application now works in the Internet Explorer, the previous one wasn't showing the Tag app. window correctly.
 * The bug is fixed when the tag is deleted. The Information popup window was showing id from the deleted tag, because the tag hasn't been removed from the database correctly.
