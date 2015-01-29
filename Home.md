@@ -6,23 +6,23 @@ This application has been forked from https://github.com/fpiraneo/oclife. The ma
 ## Tags window
 Now there is a choice between two types of view (list and grid view) within **Tags** application itself. The list view is set as default, due to app's main purpose. 
 
-Also, now one can download, preview and delete tags directly in **Tags** interface. Preview is available only for images and PDFs (Picture 3). _Delete tag_ opens new popup dispalying all the tags of a chosen file, so one can choose tags to delete and confirm (Picture 4).
+Also, now one can download, preview and delete tags directly in **Tags** interface. Preview is available only for images and PDFs (Figure 3). _Delete tag_ opens new popup dispalying all the tags of a chosen file, so one can choose tags to delete and confirm (Figure 4).
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slika22.png" width="700px" />
 
-_Picture 1: List view_
+_Figure 1: List view_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slica.png" width="700px" />
 
-_Picture 2: Grid view_
+_Figure 2: Grid view_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/pdf.png" width="700px" />
 
-_Picture 3: Preview PDF_
+_Figure 3: Preview PDF_
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/delete.png" width="700px" />
 
-_Picture 4: Delete tags_
+_Figure 4: Delete tags_
 
 ## Information
 
@@ -30,18 +30,18 @@ Instead of _Informations_ (uncountable), in the Files window, the option has bee
 
 EXIF is deleted, and the popup window is a bit shorter.
 
-When one wants to append a new tag or rename an existing tag, but the name already exists, alert comes out (Picture 5)
+When one wants to append a new tag or rename an existing tag, but the name already exists, alert comes out (Figure 5)
 
 Also, tags are case-insensitive, "al" and "AL" are the same (Picure 6).
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/slika1.png" width="700px" />
 
-_Picture 5:Information window_
+_Figure 5:Information window_
 
 
 <img src="https://github.com/UrosStankovic/ownTags/blob/master/docs/images/menjanje.png" width="700px" />
 
-_Picture 6:Case-insensitive_
+_Figure 6:Case-insensitive_
 
 # Minor changes
 
