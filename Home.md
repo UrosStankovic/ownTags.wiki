@@ -50,3 +50,6 @@ _Figure 6:Case-insensitive_
 * Serbian translation added (Latin and cyrillic).
 * The owner of the tag can now change tag ownership. The original app only allows admin to do that.
 * The bug is fixed when a new tag is added and the root is not selected. The original app was showing changes only upon manual refresh.
+* Added and-or search option.
+* Faster search speed with memcache.
+* Fixed user's permissions. 
